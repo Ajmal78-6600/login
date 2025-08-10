@@ -1,0 +1,42 @@
+#div1{
+    position: relative;
+    top: 50%;
+    text-align: center;
+    margin: 5px;
+
+    
+    
+
+}
+
+
+#username1{
+    padding: 5px;
+    margin: 5px;
+}
+#password1{
+   margin: 5px;
+   padding: 5px;
+}
+#submit{
+    margin: 10px;
+    padding: 10px;
+    width: 350px;
+    border-radius: 15px;
+}
+#hh{
+    padding: 20px;
+    margin: 20px;
+}
+#res{
+    position: relative;
+    left: 250px;
+    top: 89px;
+    
+   
+}
+#result{
+    width: 300px;
+    border-radius: 15px;
+    height: 100px;
+}
